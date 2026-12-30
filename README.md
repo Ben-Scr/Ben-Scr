@@ -1,1 +1,1 @@
-<img src="assets/island.svg" width="100%" alt="Pixel-art island of the day: Quelorness, meadow isle at day, clear skies, a hut" />
+<img src="assets/island.svg" width="100%" alt="Pixel-art island of the day: Karness, palm cay at night, clear skies, last quarter" />
