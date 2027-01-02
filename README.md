@@ -1,1 +1,1 @@
-<img src="assets/island.svg" width="100%" alt="Pixel-art island of the day: Thalargarde, New Year fireworks, frozen isle at night, clear skies, last quarter, a lighthouse" />
+<img src="assets/island.svg" width="100%" alt="Pixel-art island of the day: Karecay, frozen isle at night, snowfall, a windmill" />
